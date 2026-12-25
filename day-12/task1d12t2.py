@@ -1,0 +1,2 @@
+print("A client is a program or device (like a browser or Python script) that requests data or services. A server is a computer or program that listens for those requests, processes them, and sends back responses. The client initiates communication; the server waits and responds.")
+print("An HTTP GET request asks a server to retrieve and send back data from a specified URL without modifying anything on the server. It is the standard method used for fetching web pages, APIs, and resources.")
